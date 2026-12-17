@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012541-B62B-TripleSystemForcingAboveTheFirstUncountableCardinal",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "633740692772ac2ba8fdae093177f7b9234f03f96288f158b695658ad77a9bbc",
+      "source": {
+        "revision": "3b06ffa190bbf160912610290952407e27ddbc72",
+        "path": "README.md",
+        "sha256": "47aafe8112c9030d8ff2e952c9f21f91c3223546cd9efcf76149e606d7535688",
+        "authors": [
+          "Paul Erdős",
+          "Fred Galvin",
+          "András Hajnal"
+        ],
+        "locator": "Paul Erdős, Fred Galvin and András Hajnal, On set-systems having large chromatic number and not containing prescribed subsystems, Infinite and Finite Sets, vol. I, pp. 425–513 (1975). Section 14, Problem 10.C, printed p. 499, scan p. 75.",
+        "prior_credit": "Eric Li's exact-spectrum dichotomy gives the transfer by contraposition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $F$ be a finite triple system. If every triple system of chromatic number strictly greater than $\\aleph_1$ contains $F$, does every uncountably chromatic triple system contain $F$?",
+          "title": "Transferring finite triple-system containment to the first uncountable chromatic cardinal",
+          "value": "This proposition isolates the two strict chromatic thresholds in the 1975 question."
+        },
+        "zh": {
+          "statement": "设 $F$ 是有限三元组系。如果每个色数严格大于 $\\aleph_1$ 的三元组系都包含 $F$，那么每个色数不可数的三元组系是否都包含 $F$？",
+          "title": "将有限三元组系的必现性推广到第一不可数色数",
+          "value": "该命题明确保留 1975 年原问中两个严格的色数门槛。"
+        }
+      }
+    }
+  }
 }
